@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Participant extends Model
+{
+    protected $fillable = [
+        'name',
+        'email',
+        'phone'
+    ];
+
+    public function registrations()
+    {
+        return $this->hasMany(EventRegistration::class);
+    }
+
+    public function responses()
+    {
+        return $this->hasMany(SurveyResponse::class);
+    }
+}

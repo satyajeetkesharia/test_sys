@@ -1,0 +1,1 @@
+php artisan serve          the project will be started  http://127.0.0.1:8000   press ctrl + c to start server
